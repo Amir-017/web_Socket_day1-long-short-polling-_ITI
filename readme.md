@@ -1,0 +1,1 @@
+i'm literaly finised learning long , short polling and day 2 is about web socket and real time application and how u can create it
